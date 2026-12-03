@@ -172,7 +172,7 @@ If MongoDB is not running, the application will continue to work, but audit logg
 
 ## 👩‍💻 Author
 
-**Manpreet Kaur**
+**Ankit Yadav**
 
 🎓 B.Tech CSE  
 🏫 K.R. Mangalam University (SOET)
